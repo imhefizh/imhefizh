@@ -1,12 +1,12 @@
-<img src="https://github.com/imhefizh/imhefizh/blob/main/assets/profile-bar.jpg"></img>
+<img src="https://github.com/imhefizh/imhefizh/blob/main/assets/profile-bar-2.jpg"></img>
 
 <h2 align="center">Core Repos</h2>
 <p align="center">
-  <a href="https://github.com/imhefizh/ArcMind"><img src="https://img.shields.io/badge/ArcMind 🗁-8C1006?style=for-the-badge"></a>
-  <a href="https://github.com/imhefizh/FrontEnd-Lab"><img src="https://img.shields.io/badge/FrontEnd Lab 🗁-8C1006?style=for-the-badge"></a>
-  <a href="https://github.com/imhefizh/BackEnd-Lab"><img src="https://img.shields.io/badge/BackEnd Lab 🗁-8C1006?style=for-the-badge"></a>
-  <a href="https://github.com/imhefizh/AI-Lab"><img src="https://img.shields.io/badge/AI Lab 🗁-8C1006?style=for-the-badge"></a>
-  <a href="https://github.com/imhefizh/Database-Lab"><img src="https://img.shields.io/badge/Database Lab -8C1006?style=for-the-badge"></a>
+  <a href="https://github.com/imhefizh/ArcMind"><img src="https://img.shields.io/badge/ArcMind 🗁-AF997F?style=for-the-badge"></a>
+  <a href="https://github.com/imhefizh/FrontEnd-Lab"><img src="https://img.shields.io/badge/FrontEnd Lab 🗁-AF997F?style=for-the-badge"></a>
+  <a href="https://github.com/imhefizh/BackEnd-Lab"><img src="https://img.shields.io/badge/BackEnd Lab 🗁-AF997F?style=for-the-badge"></a>
+  <a href="https://github.com/imhefizh/AI-Lab"><img src="https://img.shields.io/badge/AI Lab 🗁-AF997F?style=for-the-badge"></a>
+  <a href="https://github.com/imhefizh/Database-Lab"><img src="https://img.shields.io/badge/Database Lab 🗁-AF997F?style=for-the-badge"></a>
 </p>
 
 ---
